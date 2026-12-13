@@ -1,0 +1,15 @@
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\bin\Debug\net10.0\finalproject_for_algoprog.exe
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\bin\Debug\net10.0\finalproject_for_algoprog.deps.json
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\bin\Debug\net10.0\finalproject_for_algoprog.runtimeconfig.json
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\bin\Debug\net10.0\finalproject_for_algoprog.dll
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\bin\Debug\net10.0\finalproject_for_algoprog.pdb
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.AssemblyInfoInputs.cache
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.AssemblyInfo.cs
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.csproj.CoreCompileInputs.cache
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.sourcelink.json
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.dll
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\refint\finalproject_for_algoprog.dll
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.pdb
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\finalproject_for_algoprog.genruntimeconfig.cache
+C:\Users\79033\Desktop\study\оап\finalproject_for_algoprog\obj\Debug\net10.0\ref\finalproject_for_algoprog.dll

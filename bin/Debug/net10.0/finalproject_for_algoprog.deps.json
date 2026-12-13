@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "finalproject_for_algoprog/1.0.0": {
+        "runtime": {
+          "finalproject_for_algoprog.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "finalproject_for_algoprog/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
