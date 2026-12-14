@@ -24,7 +24,7 @@ namespace SolarSystemSimulator.Display
 
         public Renderer() //конструктор метода рендера
         {
-            field = new char[FieldHeight, FieldWidth];
+            field = new char[FieldHeight, FieldWidth]; //создаёт двумерное поле, на котором программа будет рисовать Солнечную систему
         }
 
         public void Render(Simulation simulation, Settings settings)
@@ -47,7 +47,7 @@ namespace SolarSystemSimulator.Display
                 Planet planet = simulation.Planets[i];
 
                 double radius =
-                    Math.Log(1 + planet.OrbitRadius) * OrbitScale;
+                    Math.Log(1 + planet.OrbitRadius) * OrbitScale; //переводим реальный радиус орбиты в экранный масштаб
 
                 int x = CenterX +
                     (int)Math.Round(radius * Math.Cos(planet.Angle));
