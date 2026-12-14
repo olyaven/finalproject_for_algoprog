@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("finalproject_for_algoprog")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+287332104be8ff540e159dfe23e2153910167eaf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca86545efa5625ff0617f3c286481881a2dc6da5")]
 [assembly: System.Reflection.AssemblyProductAttribute("finalproject_for_algoprog")]
 [assembly: System.Reflection.AssemblyTitleAttribute("finalproject_for_algoprog")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
