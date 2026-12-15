@@ -1,97 +1,153 @@
-﻿using System;
-//чтобы писать код короче 
+﻿
+string[] movies = { "movie1", "movie2" };
+int[] prices = { 300, 400 };
 
-using System.Threading;
-using System.Collections.Generic;
-//используется чтобы иметь возможность ставить симуляцию на паузу каждый этап рендера чтобы не нагружать процессор очень и чтобы использовать лист для планет
+List<string> cart = new List<string>();
+int total = 0;
 
-using SolarSystemSimulator.Models;
-using SolarSystemSimulator.Core;
-using SolarSystemSimulator.Display;
-//доступ к собственным классам и настройкам
+Console.WriteLine("КИНОТЕАТР под названием 'я третий раз переписываю проект'");
+Console.WriteLine();
+Console.WriteLine("Доступные фильмы:");
+Console.WriteLine("1. movie1 - 300 рублей");
+Console.WriteLine("2. movie2 - 400 рублей");
 
-namespace SolarSystemSimulator //более чистый код без путаницы с именами
+Console.WriteLine();
+Console.Write("Выберите фильм (1 или 2): ");
+int movieChoice = int.Parse(Console.ReadLine());
+
+if (movieChoice == 1)
 {
-    class Program //среда для работы кода
+    Console.WriteLine("Вы выбрали movie1");
+}
+else if (movieChoice == 2)
+{
+    Console.WriteLine("Вы выбрали movie2");
+}
+else
+{
+    Console.WriteLine("Неверный номер фильма");
+}
+
+Console.Write("Сколько билетов купить?");
+int ticketCount = int.Parse(Console.ReadLine());
+
+if (movieChoice == 1)
+{
+    for (int i = 0; i < ticketCount; i++)
     {
-        static void Main() //с метода мейн программа начинает работать
-        {
-            Console.CursorVisible = false;
-
-            Settings settings = new Settings();
-            //программа обращается к классу Settings и создаёт объект
-            //тип переменной (имя класса), имя переменной (через неё вызываем переменную), new S.. - вызов конструктора, в скобках мог быть первый/второй/тд аргумент 
-
-            List<Planet> planets = new List<Planet>
-        {
-            new Planet(0.387, 0.241, 0.0),
-            new Planet(0.723, 0.615, 1.1),
-            new Planet(1.000, 1.000, 2.2),
-            new Planet(1.524, 1.881, 3.3),
-            new Planet(5.203, 11.862, 4.4),
-            new Planet(9.537, 29.457, 5.5),
-            new Planet(19.191, 84.017, 0.7),
-            new Planet(30.069, 164.800, 1.9)
-        };
-
-
-            Simulation simulation = new Simulation(settings, planets); //тоже что и Settings settings = new Settings(), только с аргументами в скобках. симуляция принимает два объекта (настройки и список планет). благодаря этому он может изменять время симуляции и рассчитывать положение каждой планеты.
-
-
-            Renderer renderer = new Renderer(); //класс имя = новый объект
-
-            bool running = true; //пока running равна true, симуляция продолжает работать
-
-
-            while (running) //дальше бесконечный цикл который считывает с клавиатуры настройки
-            //здесь НАЧИНАЕТСЯ условие если running == true
-            {
-                if (Console.KeyAvailable) //если в консоле есть не прочитанная клавиша
-                {
-                    ConsoleKey key = Console.ReadKey(true).Key; //проверка не нажал ли пользователь какую то клавишу
-
-                    switch (key) //замена иф и елсе иф
-                    {
-                        case ConsoleKey.Spacebar:
-                            settings.IsPaused = !settings.IsPaused;
-                            break;
-
-                        case ConsoleKey.OemPlus:
-                        case ConsoleKey.Add:
-                            settings.StepsPerFrame =
-                                Math.Min(settings.StepsPerFrame * 2, 384);
-                            break;
-
-                        case ConsoleKey.OemMinus:
-                        case ConsoleKey.Subtract:
-                            settings.StepsPerFrame =
-                                Math.Max(settings.StepsPerFrame / 2, 1);
-                            break;
-
-                        case ConsoleKey.Q:
-                            running = false;
-                            break;
-                    }
-                }
-
-                if (!settings.IsPaused)
-                {
-                    int i = 0;
-                    while (i < settings.StepsPerFrame)
-                    {
-                        simulation.Step();
-                        i++;
-                    }
-                }
-                //если симуляция не на паузе — прокрути её вперёд на StepsPerFrame шагов, вызывая Step() нужное число раз. то есть это буквально кор кода, который позволяет планетам двигаться
-
-                renderer.Render(simulation, settings); //отображение симуляции, метод Рендер у объекта рендер. эта команда сама не рассчитывает движение планет. Расчёты выполняются раньше, при вызове simulation.Step()
-                Thread.Sleep(settings.FrameDelay); //команда чтобы давать CPU выдохнуть
-            }
-
-            //здесь заканчивается условие если running == true и программа заканчивается
-            Console.Clear();
-            Console.CursorVisible = true;
-        }
+        cart.Add("movie1 - 300 рублей");
+        total = total + 300;
     }
 }
+else if (movieChoice == 2)
+{
+    for (int i = 0; i < ticketCount; i++)
+    {
+        cart.Add("movie2 - 400 рублей");
+        total = total + 400;
+    }
+}
+
+Console.WriteLine();
+Console.WriteLine("=== ПОПКОРН ===");
+Console.WriteLine("Введите вкус и размер двумя цифрами:");
+Console.WriteLine("(Например: 11 - шоколадный, 400 грамм)");
+Console.WriteLine("Вкусы:");
+Console.WriteLine("1 - Шоколадный");
+Console.WriteLine("2 - Карамельный");
+Console.WriteLine("3 - Сырный");
+Console.WriteLine();
+Console.WriteLine("Размер:");
+Console.WriteLine("1 - 400 грамм");
+Console.WriteLine("2 - 600 грамм");
+Console.WriteLine("3 - 800 грамм");
+
+Console.Write("Ваш выбор: ");
+int popcornChoice = int.Parse(Console.ReadLine());
+
+string popcorn = "";
+int popcornPrice = 0;
+
+switch (popcornChoice)
+{
+    case 11:
+        popcorn = "Шоколадный, 400 г";
+        popcornPrice = 200;
+        break;
+
+    case 12:
+        popcorn = "Шоколадный, 600 г";
+        popcornPrice = 300;
+        break;
+
+    case 13:
+        popcorn = "Шоколадный, 800 г";
+        popcornPrice = 400;
+        break;
+
+    case 21:
+        popcorn = "Карамельный, 400 г";
+        popcornPrice = 200;
+        break;
+
+    case 22:
+        popcorn = "Карамельный, 600 г";
+        popcornPrice = 300;
+        break;
+
+    case 23:
+        popcorn = "Карамельный, 800 г";
+        popcornPrice = 400;
+        break;
+
+    case 31:
+        popcorn = "Сырный, 400 г";
+        popcornPrice = 200;
+        break;
+
+    case 32:
+        popcorn = "Сырный, 600 г";
+        popcornPrice = 300;
+        break;
+
+    case 33:
+        popcorn = "Сырный, 800 г";
+        popcornPrice = 400;
+        break;
+
+    default:
+        popcorn = "Неверный выбор";
+        popcornPrice = 0;
+        break;
+}
+
+total = total + popcornPrice;
+
+if (popcornPrice > 0)
+{
+    cart.Add("Попкорн: " + popcorn);
+}
+
+Console.WriteLine();
+Console.WriteLine("Корзина:");
+
+for (int i = 0; i < cart.Count; i++)
+{
+    Console.WriteLine(cart[i]);
+}
+
+Console.WriteLine("--------------------");
+Console.WriteLine("Сумма без скидки: " + total + " рублей");
+
+if (total > 1000)
+{
+    total = total - total * 10 / 100;
+    Console.WriteLine("Скидка 10% применена!");
+}
+else
+{
+    Console.WriteLine("Скидки нет");
+}
+
+Console.WriteLine("ИТОГО: " + total + " рублей");
+Console.WriteLine("Спасибо за покупку!");
